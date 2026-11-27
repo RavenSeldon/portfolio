@@ -157,6 +157,8 @@ h4 { font-size: 11px; margin-top: 19px; line-height: 1.7; }
 .hatchery-feature h3 { margin-top: 8px; }
 .hatchery-feature p:not(.eyebrow) { margin-top: 9px; font-size: 13px; }
 .hatchery-feature > .text-link { flex-shrink: 0; margin-left: auto; }
+.hatchery-feature + .hatchery-feature { border-top: 0; }
+.microcosmos-feature .hatchery-mark { border-radius: 50%; filter: drop-shadow(0 0 14px rgba(124, 92, 255, .28)); }
 /* Reusable link cards: the grid adapts automatically when entries are added. */
 .link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
 .link-card { display: flex; flex-direction: column; min-width: 0; padding: 27px; border: 1px solid var(--line); background: var(--surface); break-inside: avoid; }
