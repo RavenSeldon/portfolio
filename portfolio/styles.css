@@ -471,3 +471,19 @@ body { background-image: none; }
 /* Keep the current section readable inside the phone navigation rail. */
 .nav-inner { scroll-padding-inline: 16px; }
 .section-nav a:focus-visible { outline-offset: -3px; border-radius: 3px; }
+
+/* Give the two playable worlds enough room for their own artwork to lead. */
+.showcase-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.showcase-grid .hatchery-feature { min-width:0; display:flex; flex-direction:column; align-items:stretch; gap:22px; padding:26px; border:1px solid var(--glass-edge); border-radius:7px; background:linear-gradient(145deg,var(--glass-top),transparent 60%),var(--surface); box-shadow:inset 0 1px 0 var(--glass-top); }
+.showcase-grid .hatchery-mark { width:100%; height:160px; padding:12px; object-fit:contain; border-radius:5px; background:radial-gradient(ellipse at center,var(--halo),transparent 70%); }
+.showcase-grid .hatchery-feature > div { flex:1; min-width:0; }
+.showcase-grid .hatchery-feature h3 { font-size:30px; line-height:1.2; }
+.showcase-grid .hatchery-feature > .text-link { display:flex; justify-content:space-between; margin:0; padding-top:15px; border-top:1px solid var(--glass-edge); overflow-wrap:anywhere; }
+@media(max-width:760px) {
+ .showcase-grid { grid-template-columns:1fr; }
+ .showcase-grid .hatchery-feature { padding:24px; gap:19px; }
+ .showcase-grid .hatchery-mark { height:150px; }
+ .showcase-grid .hatchery-feature h3 { font-size:28px; }
+}
+@media(max-width:380px) { .showcase-grid .hatchery-feature { padding:20px; } }
+@media print { .showcase-grid { display:block; } .showcase-grid .hatchery-feature { background:white; box-shadow:none; break-inside:avoid; margin-bottom:20px; } .showcase-grid .hatchery-mark { height:100px; } }
