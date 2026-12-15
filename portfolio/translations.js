@@ -128,7 +128,8 @@ window.PORTFOLIO_TRANSLATIONS = {
     "seventh.resources": "Ressources de recherche de The Seventh Seat",
     "seventh.paper": "Lire l’article ↗",
     "seventh.pdf": "PDF de lecture ↓",
-    "seventh.records": "Code et archives de recherche ↗"
+    "seventh.records": "Code et archives de recherche ↗",
+    "maitradvaita.description": "Une constellation d’idées, de pièces reliées et d’expériences jouables. Un espace immersif à explorer à votre rythme."
   },
   "nl": {
     "skip": "Naar inhoud",
@@ -258,7 +259,8 @@ window.PORTFOLIO_TRANSLATIONS = {
     "seventh.resources": "Onderzoeksbronnen van The Seventh Seat",
     "seventh.paper": "Lees het artikel ↗",
     "seventh.pdf": "Leesversie als PDF ↓",
-    "seventh.records": "Code en onderzoeksgegevens ↗"
+    "seventh.records": "Code en onderzoeksgegevens ↗",
+    "maitradvaita.description": "Een constellatie van ideeën, verbonden kamers en speelbare experimenten. Een meeslepende ruimte om in je eigen tempo te verkennen."
   },
   "zh-Hans": {
     "skip": "跳转到内容",
@@ -388,7 +390,8 @@ window.PORTFOLIO_TRANSLATIONS = {
     "seventh.resources": "The Seventh Seat 研究资源",
     "seventh.paper": "阅读论文 ↗",
     "seventh.pdf": "阅读版 PDF ↓",
-    "seventh.records": "代码与研究记录 ↗"
+    "seventh.records": "代码与研究记录 ↗",
+    "maitradvaita.description": "由想法、相互连接的房间和可玩的实验组成的星座。在这个沉浸式空间里，以自己的节奏探索。"
   },
   "ja": {
     "skip": "本文へ移動",
@@ -518,7 +521,8 @@ window.PORTFOLIO_TRANSLATIONS = {
     "seventh.resources": "The Seventh Seatの研究資料",
     "seventh.paper": "論文を読む ↗",
     "seventh.pdf": "閲覧用PDF ↓",
-    "seventh.records": "コードと研究記録 ↗"
+    "seventh.records": "コードと研究記録 ↗",
+    "maitradvaita.description": "アイデア、つながる部屋、遊べる実験が織りなす星座。自分のペースで探索できる没入型の空間です。"
   },
   "en": {
     "dark": "Dark",

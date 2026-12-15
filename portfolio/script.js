@@ -17,7 +17,7 @@
     toggle.setAttribute('aria-label', themeText(dark ? 'toLight' : 'toDark', `Switch to ${dark ? 'light' : 'dark'} mode`));
     label.textContent = themeText(dark ? 'light' : 'dark', dark ? 'Light' : 'Dark');
     toggle.title = toggle.getAttribute('aria-label');
-    themeColor.content = dark ? '#0d1024' : '#f6f7fc';
+    themeColor.content = dark ? '#000000' : '#f6f7fc';
   }
 
   document.addEventListener('portfolio:languagechange', () => applyTheme(root.dataset.theme));

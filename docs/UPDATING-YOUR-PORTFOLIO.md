@@ -231,3 +231,41 @@ If the rebase succeeds, run the checks and push again. If it reports conflicts, 
 ## A reusable request for an assistant
 
 > Update this existing static portfolio. Add [project name] to [bucket], linking to [exact URL]. Here is the accurate description and my contribution: [text]. Preserve Space Mono, both themes, every other link, and the current layout. Add French, Dutch, Simplified Chinese and Japanese translations for new text, preserving uncertainty and scope. Keep images small. Run tools/check_portfolio.py --strict and JavaScript syntax checks, preview the changed section on mobile and desktop, then [save locally / commit and push]. Update the guide only if the workflow changes.
+
+
+## Celestial editorial preview · 14 December 2026
+
+The current local refinement retains the project order, all page copy and existing
+links. It pairs Fraunces display headings with Space Mono labels and a system sans
+reading face, adds an original inline SVG BEN.MD constellation, and updates spacing,
+mobile controls and dark-theme colours. The comet enters once over 4.5 seconds and
+then rests; reduced-motion preferences disable that entrance. No canvas, new
+framework, dependency or live publishing is involved.
+
+Fonts are local under `portfolio/assets/fonts/`, with original SIL OFL licences.
+Fraunces and Space Mono were copied from the existing Maitrādvaita font collection;
+Fraunces originates from https://github.com/google/fonts/tree/main/ofl/fraunces.
+The existing Google Fonts network calls were removed.
+
+Verification: strict offline checker, JavaScript syntax and whitespace checks pass;
+all five languages fit a 320px browser viewport in both themes. Mobile research
+anchor/active navigation and 390px/desktop compositions were inspected. Browser
+console has no errors. This does not establish physical-device performance or
+revalidate remote project destinations. Preview only: no commit, push or deployment.
+Preview: http://127.0.0.1:4176/. Captures are under
+`/Users/theda/Root/output/portfolio-neurascape-2026-12-14/`.
+
+
+### Astral glass follow-up · publication authorized 14 December 2026
+
+Ben requested pitch-black dark mode, tighter glass, retained light mode and subtle
+astral-orca character, then explicitly authorized publishing. The existing original
+Nigerian Galactic Orca artwork is reused unmodified from Maitrādvaita, blended inside
+the decorative hero SVG. Its 266KB JPEG is the only new image; no image-generation
+service was used. Beyond the Work now gives Neurascape and Maitrādvaita companion
+portal cards. The added description has four translations. Resource version strings
+prevent a previously open page from mixing new HTML with cached old dictionaries.
+The portfolio contained no optional OpenAI acknowledgements to remove. Font licence
+notices and factual project history remain. Strict checker/syntax/diff checks pass;
+320px five-language layout and translated portal copy verified in browser. Mobile
+390px captures: /Users/theda/Root/output/portfolio-astral-glass-2026-12-14/.

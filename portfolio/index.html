@@ -19,9 +19,7 @@
         ? theme : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/Fraunces.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="icon" type="image/svg+xml" href="assets/seal/seal.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/seal/icon-32.png">
   <link rel="icon" sizes="16x16 32x32 48x48" href="assets/seal/favicon.ico">
@@ -33,15 +31,15 @@
   <meta property="og:image:alt" content="Ben Amuwo — Research, Code, Community, with a multicoloured geometric seal">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.benamuwo.com/assets/seal/portfolio-share.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="translations.js" defer></script>
-  <script src="i18n.js" defer></script>
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=astral-glass-20261214">
+  <script src="translations.js?v=astral-glass-20261214" defer></script>
+  <script src="i18n.js?v=astral-glass-20261214" defer></script>
+  <script src="script.js?v=astral-glass-20261214" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
   <header class="masthead wrap" id="top">
-    <a class="wordmark" href="#top" aria-label="Ben Amuwo, back to top" data-i18n-aria-label="home">BA<span class="wordmark-dot">.</span><span class="wordmark-label">BEN AMUWO</span></a>
+    <a class="wordmark" href="#top" aria-label="Ben Amuwo, back to top" data-i18n-aria-label="home">BA<span class="wordmark-dot">.</span><span class="wordmark-label">BEN.MD</span></a>
     <div class="header-tools">
       <a class="contact-link" href="mailto:ben.amuwo@gmail.com"><span data-i18n="contact">Get in touch</span> <span aria-hidden="true">↗</span></a>
       <label class="language-control" hidden>
@@ -76,17 +74,26 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="art-caption"><span>INTERSECTIONS / 001</span><span>道</span></div>
-        <svg viewBox="0 0 420 340" fill="none">
-          <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" class="grid-line"/></pattern></defs>
-          <rect x="0" y="0" width="420" height="340" fill="url(#grid)"/>
-          <path d="M210 16v308M28 170h364" class="axis" stroke-dasharray="3 7"/>
-          <circle cx="210" cy="170" r="133" class="orbit faint"/>
-          <ellipse cx="210" cy="170" rx="139" ry="64" transform="rotate(-35 210 170)" class="orbit"/>
-          <ellipse cx="210" cy="170" rx="139" ry="64" transform="rotate(35 210 170)" class="orbit"/>
-          <ellipse cx="210" cy="170" rx="64" ry="139" class="orbit"/>
-          <circle cx="210" cy="170" r="37" class="core"/><path d="M201 170h18m-9-9v18" class="core-cross"/>
-          <circle cx="113" cy="102" r="5" class="node"/><circle cx="317" cy="227" r="5" class="node"/><circle cx="210" cy="309" r="5" class="node"/>
-          <text x="24" y="84" class="art-label">INTELLIGENCE</text><text x="290" y="256" class="art-label">COMMUNITY</text><text x="226" y="315" class="art-label">CARE</text>
+        <svg class="celestial-map" viewBox="0 0 460 460" fill="none" focusable="false">
+          <defs>
+            <radialGradient id="map-halo"><stop stop-color="var(--blue)" stop-opacity=".16"/><stop offset=".55" stop-color="var(--accent)" stop-opacity=".06"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></radialGradient>
+            <linearGradient id="map-thread" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--blue)"/><stop offset=".5" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--mint)"/></linearGradient>
+            <linearGradient id="map-comet"><stop stop-color="var(--ember)" stop-opacity="0"/><stop offset="1" stop-color="var(--ember)"/></linearGradient>
+          </defs>
+          <circle cx="230" cy="230" r="226" fill="url(#map-halo)"/>
+          <g class="map-stars"><circle cx="384" cy="216" r="0.8"/><circle cx="131" cy="105" r="0.8"/><circle cx="106" cy="363" r="0.7"/><circle cx="381" cy="407" r="0.8"/><circle cx="432" cy="381" r="1"/><circle cx="390" cy="412" r="0.7"/><circle cx="245" cy="259" r="0.7"/><circle cx="34" cy="284" r="0.8"/><circle cx="271" cy="398" r="1.2"/><circle cx="369" cy="175" r="1.2"/><circle cx="63" cy="371" r="1"/><circle cx="333" cy="100" r="1"/><circle cx="176" cy="58" r="1"/><circle cx="358" cy="37" r="0.8"/><circle cx="181" cy="193" r="0.7"/><circle cx="179" cy="69" r="0.8"/><circle cx="360" cy="325" r="0.8"/><circle cx="439" cy="270" r="1"/><circle cx="156" cy="307" r="1"/><circle cx="121" cy="67" r="1.2"/><circle cx="421" cy="98" r="0.8"/><circle cx="186" cy="265" r="0.8"/><circle cx="363" cy="329" r="0.8"/><circle cx="263" cy="278" r="1"/><circle cx="280" cy="411" r="0.8"/><circle cx="292" cy="427" r="0.8"/><circle cx="63" cy="343" r="0.8"/><circle cx="153" cy="180" r="0.8"/><circle cx="220" cy="125" r="1"/><circle cx="226" cy="54" r="1.2"/><circle cx="205" cy="186" r="1"/><circle cx="416" cy="114" r="1.2"/><circle cx="194" cy="147" r="1"/><circle cx="37" cy="49" r="1.2"/><circle cx="379" cy="180" r="1.2"/><circle cx="249" cy="422" r="0.7"/><circle cx="39" cy="61" r="1"/><circle cx="384" cy="229" r="1.2"/><circle cx="295" cy="274" r="1.2"/><circle cx="222" cy="133" r="1"/><circle cx="175" cy="210" r="1"/><circle cx="94" cy="192" r="0.7"/><circle cx="428" cy="316" r="0.7"/><circle cx="154" cy="298" r="0.7"/><circle cx="374" cy="350" r="1.2"/><circle cx="224" cy="343" r="1.2"/><circle cx="169" cy="156" r="1.2"/><circle cx="215" cy="366" r="1"/><circle cx="183" cy="389" r="0.7"/><circle cx="223" cy="29" r="1.2"/><circle cx="256" cy="425" r="0.7"/><circle cx="106" cy="421" r="0.8"/><circle cx="84" cy="291" r="0.8"/><circle cx="248" cy="88" r="0.8"/></g>
+          <g class="map-ticks"><path d="M230.00 34.00L230.00 42.00"/><path d="M250.49 35.07L250.07 39.05"/><path d="M270.75 38.28L269.92 42.20"/><path d="M290.57 43.59L289.33 47.40"/><path d="M309.72 50.95L308.09 54.60"/><path d="M328.00 60.26L324.00 67.19"/><path d="M345.21 71.43L342.85 74.67"/><path d="M361.15 84.34L358.47 87.32"/><path d="M375.66 98.85L372.68 101.53"/><path d="M388.57 114.79L385.33 117.15"/><path d="M399.74 132.00L392.81 136.00"/><path d="M409.05 150.28L405.40 151.91"/><path d="M416.41 169.43L412.60 170.67"/><path d="M421.72 189.25L417.80 190.08"/><path d="M424.93 209.51L420.95 209.93"/><path d="M426.00 230.00L418.00 230.00"/><path d="M424.93 250.49L420.95 250.07"/><path d="M421.72 270.75L417.80 269.92"/><path d="M416.41 290.57L412.60 289.33"/><path d="M409.05 309.72L405.40 308.09"/><path d="M399.74 328.00L392.81 324.00"/><path d="M388.57 345.21L385.33 342.85"/><path d="M375.66 361.15L372.68 358.47"/><path d="M361.15 375.66L358.47 372.68"/><path d="M345.21 388.57L342.85 385.33"/><path d="M328.00 399.74L324.00 392.81"/><path d="M309.72 409.05L308.09 405.40"/><path d="M290.57 416.41L289.33 412.60"/><path d="M270.75 421.72L269.92 417.80"/><path d="M250.49 424.93L250.07 420.95"/><path d="M230.00 426.00L230.00 418.00"/><path d="M209.51 424.93L209.93 420.95"/><path d="M189.25 421.72L190.08 417.80"/><path d="M169.43 416.41L170.67 412.60"/><path d="M150.28 409.05L151.91 405.40"/><path d="M132.00 399.74L136.00 392.81"/><path d="M114.79 388.57L117.15 385.33"/><path d="M98.85 375.66L101.53 372.68"/><path d="M84.34 361.15L87.32 358.47"/><path d="M71.43 345.21L74.67 342.85"/><path d="M60.26 328.00L67.19 324.00"/><path d="M50.95 309.72L54.60 308.09"/><path d="M43.59 290.57L47.40 289.33"/><path d="M38.28 270.75L42.20 269.92"/><path d="M35.07 250.49L39.05 250.07"/><path d="M34.00 230.00L42.00 230.00"/><path d="M35.07 209.51L39.05 209.93"/><path d="M38.28 189.25L42.20 190.08"/><path d="M43.59 169.43L47.40 170.67"/><path d="M50.95 150.28L54.60 151.91"/><path d="M60.26 132.00L67.19 136.00"/><path d="M71.43 114.79L74.67 117.15"/><path d="M84.34 98.85L87.32 101.53"/><path d="M98.85 84.34L101.53 87.32"/><path d="M114.79 71.43L117.15 74.67"/><path d="M132.00 60.26L136.00 67.19"/><path d="M150.28 50.95L151.91 54.60"/><path d="M169.43 43.59L170.67 47.40"/><path d="M189.25 38.28L190.08 42.20"/><path d="M209.51 35.07L209.93 39.05"/></g>
+          <circle class="map-boundary" cx="230" cy="230" r="180"/>
+          <path class="map-axis" d="M230 18v424M18 230h424" stroke-dasharray="2 9"/>
+          <g class="map-weave"><ellipse cx="230" cy="230" rx="153" ry="62" transform="rotate(-35 230 230)"/><ellipse cx="230" cy="230" rx="153" ry="62" transform="rotate(35 230 230)"/><ellipse cx="230" cy="230" rx="62" ry="153"/><circle cx="230" cy="230" r="153"/></g>
+          <g class="map-constellation"><path d="M96 153l61-28 73 47 74-34 58 113-83 77-49-41-72 55-66-86 65-36"/><path d="M157 125v95l73 67 74-149M158 342l121-14 83-77M96 153l-4 103"/></g>
+          <image class="map-orca" href="assets/astral-orca.jpg" x="10" y="104" width="440" height="248"/>
+          <g class="map-points"><circle cx="96" cy="153" r="3"/><circle cx="157" cy="125" r="4"/><circle cx="230" cy="172" r="2"/><circle cx="304" cy="138" r="3"/><circle cx="362" cy="251" r="4"/><circle cx="279" cy="328" r="3"/><circle cx="230" cy="287" r="2"/><circle cx="158" cy="342" r="4"/><circle cx="92" cy="256" r="2"/><circle cx="157" cy="220" r="2"/></g>
+          <g class="map-spark"><path d="M157 113v24m-12-12h24M362 239v24m-12-12h24M158 330v24m-12-12h24"/></g>
+          <path class="map-signature-line" d="M186 388h88"/>
+          <text class="map-monogram" x="230" y="413" text-anchor="middle">BEN.MD</text>
+          <g class="map-comet"><path d="M105 76a198 198 0 0 1 125-44"/><circle cx="230" cy="32" r="3"/></g>
+          <g class="map-labels"><text x="38" y="113">INTELLIGENCE</text><text x="312" y="286">COMMUNITY</text><text x="172" y="366">CARE</text></g>
         </svg>
         <div class="art-caption"><span>TRUTH / HONESTY / VIRYA</span><span>道 · 愛</span></div>
       </div>
@@ -209,8 +216,11 @@
       </section>
       <section class="beyond-section" id="beyond" aria-labelledby="beyond-heading">
         <div class="section-heading"><span class="section-number">↳ /</span><div><h2 id="beyond-heading"><span data-i18n="beyond.title">Beyond the Work</span></h2></div></div>
+        <div class="world-portals">
+          <article class="world-card neurascape-world"><span class="world-index" aria-hidden="true">01 / NEURASCAPE</span><div class="beyond-title"><h3>Neurascape</h3><a href="https://benamuwo.me" target="_blank" rel="noopener noreferrer">benamuwo.me ↗</a></div><p><span data-i18n="neurascape.description">A personal digital landscape for writing, images, experiments, and fragments that do not quite belong in a portfolio or research archive. Part notebook, part gallery, part evolving map of whatever has my attention.</span></p></article>
+          <article class="world-card maitra-world"><span class="world-index" aria-hidden="true">02 / MAITRĀDVAITA</span><div class="beyond-title"><h3>Maitrādvaita</h3><a href="https://maitradvaita.com" target="_blank" rel="noopener noreferrer">maitradvaita.com ↗</a></div><p><span data-i18n="maitradvaita.description">A constellation of ideas, connected rooms, and playable experiments. An immersive space to explore at your own pace.</span></p></article>
+        </div>
         <div class="beyond-list">
-          <article><div class="beyond-title"><h3>Neurascape</h3><a href="https://benamuwo.me" target="_blank" rel="noopener noreferrer">benamuwo.me ↗</a></div><p><span data-i18n="neurascape.description">A personal digital landscape for writing, images, experiments, and fragments that do not quite belong in a portfolio or research archive. Part notebook, part gallery, part evolving map of whatever has my attention.</span></p></article>
           <article><div class="beyond-title"><h3><span data-i18n="scuba.title">Scuba Diving &amp; Ocean Conservation</span></h3><a href="https://instagram.com/benamuwo" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p><span data-i18n="scuba.description">Search-and-rescue certified scuba diver with a longstanding interest in marine conservation and ecological restoration. Recent volunteer work included reef-conservation work in Sabah, Malaysia.</span></p><p><span data-i18n="scuba.line">The splendor of the abyss calls.</span></p></article>
           <article><div class="beyond-title"><h3>Substack</h3><a href="https://benamuwo.substack.com" target="_blank" rel="noopener noreferrer">benamuwo.substack.com ↗</a></div><p><span data-i18n="substack.description">Writing, notes, and ideas in progress.</span></p></article>
           <article><div class="beyond-title"><h3>GitHub</h3><a href="https://github.com/RavenSeldon" target="_blank" rel="noopener noreferrer">RavenSeldon ↗</a></div><p><span data-i18n="github.description">Earlier experiments, open-source projects, and software.</span></p></article>
