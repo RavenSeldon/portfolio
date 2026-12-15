@@ -33,17 +33,34 @@
     if (!explicitChoice) applyTheme(event.matches ? 'dark' : 'light');
   });
 
-  const navLinks = [...document.querySelectorAll('.section-nav a')];
+  const nav = document.querySelector('.section-nav');
+  const navTrack = nav.querySelector('.nav-inner');
+  const navLinks = [...nav.querySelectorAll('a')];
+  let activeLink = null;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));
   let scheduled = false;
   function updateCurrentSection() {
-    const marker = document.querySelector('.section-nav').getBoundingClientRect().height + 90;
+    const navHeight = nav.getBoundingClientRect().height;
+    root.style.setProperty('--section-offset', `${Math.ceil(navHeight + 24)}px`);
+    const marker = navHeight + 36;
     let current = sections[0];
     for (const section of sections) {
       if (section.getBoundingClientRect().top <= marker) current = section;
     }
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) {
       current = sections[sections.length - 1];
+    }
+    const nextLink = navLinks[sections.indexOf(current)];
+    if (nextLink !== activeLink) {
+      activeLink = nextLink;
+      const track = navTrack.getBoundingClientRect();
+      const item = activeLink.getBoundingClientRect();
+      const padding = 16;
+      const delta = item.left < track.left + padding ? item.left - track.left - padding
+        : item.right > track.right - padding ? item.right - track.right + padding : 0;
+      // Move only the navigation rail, never the reader's vertical position.
+      if (delta) navTrack.scrollTo({ left: navTrack.scrollLeft + delta, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
     }
     navLinks.forEach((link, index) => {
       if (sections[index] === current) link.setAttribute('aria-current', 'location');
@@ -58,5 +75,8 @@
   }
   window.addEventListener('scroll', scheduleUpdate, { passive: true });
   window.addEventListener('resize', scheduleUpdate);
+  document.addEventListener('portfolio:languagechange', () => { activeLink = null; scheduleUpdate(); });
+  new ResizeObserver(() => { activeLink = null; scheduleUpdate(); }).observe(nav);
+  document.fonts.ready.then(scheduleUpdate);
   updateCurrentSection();
 })();
