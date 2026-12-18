@@ -80,3 +80,26 @@
   document.fonts.ready.then(scheduleUpdate);
   updateCurrentSection();
 })();
+
+// The pearl marks the current second. The ruby is ten seconds ahead.
+// Leave the engraved arc still for readers who prefer reduced motion.
+(() => {
+  const dial = document.querySelector('[data-sight-dial]');
+  if (!dial || !('IntersectionObserver' in window)) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, timer;
+  function sync() {
+    clearTimeout(timer);
+    if (document.hidden || !visible || still.matches) return;
+    const now = Date.now();
+    dial.setAttribute('transform', 'rotate(' + (Math.floor(now / 1000) % 60 * 6) + ' 230 230)');
+    timer = setTimeout(sync, 1010 - now % 1000);
+  }
+  const observer = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  });
+  observer.observe(dial.closest('svg'));
+  still.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+})();

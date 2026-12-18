@@ -31,10 +31,10 @@
   <meta property="og:image:alt" content="Ben Amuwo — Research, Code, Community, with a multicoloured geometric seal">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.benamuwo.com/assets/seal/portfolio-share.png">
-  <link rel="stylesheet" href="styles.css?v=astral-showcase-20261214">
+  <link rel="stylesheet" href="styles.css?v=fourth-sight-1">
   <script src="translations.js?v=astral-showcase-20261214" defer></script>
   <script src="i18n.js?v=astral-showcase-20261214" defer></script>
-  <script src="script.js?v=astral-showcase-20261214" defer></script>
+  <script src="script.js?v=fourth-sight-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
@@ -73,7 +73,7 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="art-caption"><span>INTERSECTIONS / 001</span><span>道</span></div>
+        <div class="art-caption"><span>INTERSECTIONS / IV</span><span>道</span></div>
         <svg class="celestial-map" viewBox="0 0 460 460" fill="none" focusable="false">
           <defs>
             <radialGradient id="map-halo"><stop stop-color="var(--blue)" stop-opacity=".16"/><stop offset=".55" stop-color="var(--accent)" stop-opacity=".06"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></radialGradient>
@@ -92,10 +92,41 @@
           <g class="map-spark"><path d="M157 113v24m-12-12h24M362 239v24m-12-12h24M158 330v24m-12-12h24"/></g>
           <path class="map-signature-line" d="M186 388h88"/>
           <text class="map-monogram" x="230" y="413" text-anchor="middle">BEN.MD</text>
-          <g class="map-comet"><path d="M105 76a198 198 0 0 1 125-44"/><circle cx="230" cy="32" r="3"/></g>
+          <g class="sight-plate">
+            <defs>
+              <linearGradient id="silver-thread" x1="0" y1="0" x2="1" y2="0">
+                <stop stop-color="#e0c089"/><stop offset=".24" stop-color="#f8deef"/>
+                <stop offset=".5" stop-color="#9f89bd"/><stop offset=".76" stop-color="#f8deef"/>
+                <stop offset="1" stop-color="#e0c089"/>
+              </linearGradient>
+              <g id="sight-wing">
+                <path d="M14 135V91L78 27h59M14 325v44l64 64h59M23 101L87 37h16M23 359l64 64h16"/>
+                <path d="M65 58v24M55 68h20M65 63l4 5-4 5-4-5z"/>
+                <path d="M9 219h22M9 229h17M9 239h12" stroke="#fff3db" stroke-width="2.5"/>
+                <path d="M119 113Q132 95 170 85L211 78M119 347Q132 365 170 375L211 382"/>
+                <circle cx="14" cy="135" r="2" fill="#ffe5c2"/><circle cx="14" cy="325" r="2" fill="#ffe5c2"/>
+              </g>
+            </defs>
+            <use href="#sight-wing"/><use href="#sight-wing" transform="translate(460 0) scale(-1 1)"/>
+            <circle cx="230" cy="230" r="188" stroke-opacity=".48"/>
+            <circle cx="230" cy="230" r="198" stroke-opacity=".35"/>
+            <g stroke="url(#silver-thread)" stroke-width=".8" opacity=".85">
+              <path d="M30 230C138 76 322 76 430 230C322 384 138 384 30 230Z"/>
+              <path d="M30 230C112 124 348 124 430 230C348 336 112 336 30 230Z"/>
+              <path d="M30 230C117 42 343 42 430 230C343 418 117 418 30 230Z" opacity=".62"/>
+            </g>
+            <path d="M230 46l9 15-9 15-9-15z" fill="#a7254c"/>
+            <path d="M230 48v26l-8-13z" fill="#ff9c9e" stroke="none"/>
+            <text x="230" y="99" text-anchor="middle">IV</text>
+            <g data-sight-dial transform="rotate(315 230 230)">
+              <path d="M230 32a198 198 0 0 1 171.47 99" stroke="url(#map-comet)" stroke-width="2"/>
+              <circle cx="230" cy="32" r="3" fill="#fff1d8"/>
+              <circle cx="401.47" cy="131" r="4" fill="#ff769d"/>
+            </g>
+          </g>
           <g class="map-labels"><text x="38" y="113">INTELLIGENCE</text><text x="312" y="286">COMMUNITY</text><text x="172" y="366">CARE</text></g>
         </svg>
-        <div class="art-caption"><span>TRUTH / HONESTY / VIRYA</span><span>道 · 愛</span></div>
+        <div class="art-caption"><span>TRUTH / HONESTY / VIRYA</span><span>SDZ! / +10s &nbsp; 道 · 愛</span></div>
       </div>
     </section>
     <nav class="section-nav" aria-label="Portfolio sections" data-i18n-aria-label="nav.aria">
@@ -220,7 +251,9 @@
         <div class="section-heading"><span class="section-number">↳ /</span><div><h2 id="beyond-heading"><span data-i18n="beyond.title">Beyond the Work</span></h2></div></div>
         <div class="world-portals">
           <article class="world-card neurascape-world"><span class="world-index" aria-hidden="true">01 / NEURASCAPE</span><div class="beyond-title"><h3>Neurascape</h3><a href="https://benamuwo.me" target="_blank" rel="noopener noreferrer">benamuwo.me ↗</a></div><p><span data-i18n="neurascape.description">A personal digital landscape for writing, images, experiments, and fragments that do not quite belong in a portfolio or research archive. Part notebook, part gallery, part evolving map of whatever has my attention.</span></p></article>
-          <article class="world-card maitra-world"><span class="world-index" aria-hidden="true">02 / MAITRĀDVAITA</span><div class="beyond-title"><h3>Maitrādvaita</h3><a href="https://maitradvaita.com" target="_blank" rel="noopener noreferrer">maitradvaita.com ↗</a></div><p><span data-i18n="maitradvaita.description">A constellation of ideas, connected rooms, and playable experiments. An immersive space to explore at your own pace.</span></p></article>
+          <article class="world-card maitra-world"><span class="world-index" aria-hidden="true">02 / MAITRĀDVAITA</span><div class="beyond-title"><h3>Maitrādvaita</h3><a href="https://maitradvaita.com" target="_blank" rel="noopener noreferrer">maitradvaita.com ↗</a></div><p><span data-i18n="maitradvaita.description">A constellation of ideas, connected rooms, and playable experiments. An immersive space to explore at your own pace.</span></p>
+            <a class="text-link sight-door" href="https://maitradvaita.com/#/reading" target="_blank" rel="noopener noreferrer" translate="no">IV &nbsp; / &nbsp; Fourth Sight <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
         <div class="beyond-list">
           <article><div class="beyond-title"><h3><span data-i18n="scuba.title">Scuba Diving &amp; Ocean Conservation</span></h3><a href="https://instagram.com/benamuwo" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><p><span data-i18n="scuba.description">Search-and-rescue certified scuba diver with a longstanding interest in marine conservation and ecological restoration. Recent volunteer work included reef-conservation work in Sabah, Malaysia.</span></p><p><span data-i18n="scuba.line">The splendor of the abyss calls.</span></p></article>
