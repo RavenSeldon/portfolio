@@ -497,4 +497,6 @@ body { background-image: none; }
 .sight-plate [data-sight-dial] circle { filter:drop-shadow(0 0 4px #f685a6); }
 .map-ticks { stroke:#f5c888; opacity:.78; }
 .map-labels { display:none; }
-.sight-door { margin-top:12px; min-height:44px; }
+.world-card { display: flex; flex-direction: column; }
+.world-card .resource-links { margin-top: auto; padding-top: 12px; }
+.world-card .resource-links a { text-decoration: none; }
